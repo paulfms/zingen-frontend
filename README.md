@@ -1,39 +1,34 @@
-![image](https://github.com/paulfms/projeto-zingen-frontend/assets/15272145/52abe9b2-69d4-4d89-8be0-dff0f4618617)
+# Zingen
 
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-zingen-frontend/)
 
+## About
 
-<h1 align="center"> Zingen | Karaokê 🎙 </h1>
-<p align="center"> Criado no dia 08/06/2024 </p>
+A karaoke app landing page presents singing features, subscription tiers, and download options. Follow the navigation from product highlights to pricing.
 
-## ☀️ Sobre
-O Projeto Zingen (Karaokê) do <b>MBA Fullstack Rocketseat</b>, tem como objetivo aplicar os conhecimentos de HTML e CSS Avançado aprendidos em aulas de forma prática.
+## Screenshots across devices
 
-Nesse projeto foi implementado a funcionalidade de Responsividade para dispositivo móvel e desktop com CSS, seguido dos conceitos de:
+![Zingen · Desktop](./docs/screenshots/desktop.jpg)
 
-- HTML
-- CSS
-- CSS Nesting
-- Grid-Template-Areas
-- Grid-Template-Columns
-- Grid-Column
-- Flexbox
-- @keyframes
-- @media
-- Transition
-- Transform
-- Translate
-- Box-Shadow
-- Gradient
-- Animation
+| Tablet | Mobile |
+| --- | --- |
+| ![Zingen · Tablet](./docs/screenshots/tablet.jpg) | ![Zingen · Mobile](./docs/screenshots/mobile.jpg) |
 
+## Technologies and structure
 
+| Location | Responsibility |
+| --- | --- |
+| [`index.html`](./index.html) | Places product features, plan details, and download calls to action in a single document. |
+| [`styles`](./styles) | Section styles control typography, artwork placement, and pricing cards. |
 
-## 🔗 Projeto em produção
+[Original project notes and acknowledgments](https://github.com/paulfms/projeto-zingen-frontend/blob/53ef38be244356f6affbdb9d18a8e28d84dbfb31/README.md)
 
-- Clique no Link para acessar: https://paulfms.github.io/projeto-zingen-frontend/
+## How to test locally
 
-## 🎉 Reconhecimento
+From the repository root, serve the files with Python 3 and open <http://localhost:8000>.
 
-Rocketseat e Sirius,
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-Agradeço todo o cuidado que a <b> Rocketseat </b> tem em oferecer o melhor do aprendizado no desenvolvimento web e também muito obrigado ao instrutor e orientador <b> Mayk Brito </b> por esse primeiro módulo com conteúdos ricos em conceitos e didática fantástica.
+Use the navigation to reach pricing and compare the benefits listed for each plan.
