@@ -1,6 +1,6 @@
 # Zingen
 
-[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/projeto-zingen-frontend/)
+[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/zingen-frontend/)
 
 ## Sobre
 
@@ -21,7 +21,7 @@ Landing page de um aplicativo de karaokê que apresenta recursos, planos de assi
 | [`index.html`](./index.html) | Reúne funcionalidades, detalhes dos planos e chamadas para download em um único documento. |
 | [`styles`](./styles) | Os estilos por seção controlam tipografia, posição das ilustrações e cartões de preços. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-zingen-frontend/blob/53ef38be244356f6affbdb9d18a8e28d84dbfb31/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/zingen-frontend/blob/53ef38be244356f6affbdb9d18a8e28d84dbfb31/README.md)
 
 ## Como testar localmente
 

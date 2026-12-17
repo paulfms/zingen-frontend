@@ -1,6 +1,6 @@
 # Zingen
 
-**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-zingen-frontend/)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/zingen-frontend/)
 
 ## About
 
@@ -21,7 +21,7 @@ A karaoke app landing page presents singing features, subscription tiers, and do
 | [`index.html`](./index.html) | Places product features, plan details, and download calls to action in a single document. |
 | [`styles`](./styles) | Section styles control typography, artwork placement, and pricing cards. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-zingen-frontend/blob/53ef38be244356f6affbdb9d18a8e28d84dbfb31/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/zingen-frontend/blob/53ef38be244356f6affbdb9d18a8e28d84dbfb31/README.md)
 
 ## How to test locally
 
